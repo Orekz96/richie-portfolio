@@ -1,4 +1,5 @@
-import React from "react";
+"use client";
+
 import { EXPERIENCES } from "../constants";
 import { motion } from "framer-motion";
 

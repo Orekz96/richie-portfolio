@@ -1,4 +1,5 @@
-import React from "react";
+"use client";
+
 import { PROJECTS } from "../constants";
 import { motion } from "framer-motion";
 
@@ -23,7 +24,7 @@ const Projects = () => {
               className="w-full lg:w-1/4"
             >
               <img
-                src={project.image}
+                src={project.image.src}
                 width={150}
                 height={150}
                 alt={project.title}

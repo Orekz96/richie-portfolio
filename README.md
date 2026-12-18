@@ -1,8 +1,24 @@
-# React + Vite
+# Richard Orekoya Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React portfolio application built with Next.js App Router.
 
-Currently, two official plugins are available:
+## Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Install dependencies and start the development server:
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Checks
+
+```bash
+npm run lint
+npm run build
+```
+
+The homepage is defined in `src/app/page.jsx`. Shared document metadata and
+global styles live in `src/app/layout.jsx` and `src/app/globals.css`.

@@ -1,4 +1,5 @@
-import React from "react";
+"use client";
+
 import { CONTACT } from "../constants";
 import { motion } from "framer-motion";
 
