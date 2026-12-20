@@ -26,9 +26,9 @@ npm run build
 ## Netlify
 
 The repository includes the Next.js Netlify adapter configuration in
-`netlify.toml`. This configuration does not deploy by itself. A connected
-Netlify site may still deploy when changes are pushed, according to that site's
-settings.
+`netlify.toml`, including Next.js's `.next` publish directory. This overrides
+an outdated `dist` publish setting in the Netlify UI. A connected Netlify site
+may still deploy when changes are pushed, according to that site's settings.
 
 ## Portfolio content notes
 
